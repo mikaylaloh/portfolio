@@ -6,14 +6,13 @@ technologies:
   - 2026
   - MAE 2210
 featured: true
-image: /assets/images/thermo-project.svg
-imagealt: Diagram-style thumbnail for an automobile air-conditioning analysis
+image: /assets/images/thermo-cycle.png
+imagealt: Vapor-compression refrigeration cycle diagram
 ---
 
 ## Project resources
 
 - [Download the R-1234yf property tables (XLSX)]({{ '/assets/images/R1234yf_Property_Tables_MAE2210_Textbook_Format.xlsx' | relative_url }})
-- [Download the project assignment (PDF)]({{ '/assets/images/MAE 2210 Portfolio_project draft.pdf' | relative_url }})
 
 ## Objective
 
@@ -54,7 +53,13 @@ Holding both saturation temperatures fixed isolates the effects of changing refr
 ## Project report
 
 <div class="project-pdf">
-  <iframe src="{{ '/assets/images/MAE 2210 Portfolio_project draft.pdf' | relative_url }}" title="MAE 2210 R-134a to R-1234yf project report"></iframe>
+  <iframe src="{{ '/assets/images/project.pdf' | relative_url }}#page=1&view=FitH" title="MAE 2210 R-134a to R-1234yf project report"></iframe>
 </div>
 
-[Download the complete project PDF]({{ '/assets/images/MAE 2210 Portfolio_project draft.pdf' | relative_url }})
+## Conclusion
+
+The conversion from R-134a to R-1234yf maintains the required cooling capacity of 6.50 kW while keeping the evaporator and condenser temperatures at 5°C and 50°C, respectively.
+
+However, the conversion requires a 33.65% increase in refrigerant mass flow rate and a 14.58% increase in compressor displacement. Compressor power and condenser heat rejection increase by 10.52% and 2.27%, respectively, while the cooling COP decreases by 9.49%.
+
+Changing the refrigerant affects how the entire air-conditioning system operates, even when the cooling capacity and operating temperatures remain the same. The compressor, expansion valve, and condenser may need to be adjusted to meet the operating requirements of R-1234yf.
