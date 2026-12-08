@@ -384,6 +384,23 @@ main {
   margin-bottom: $s-5;
 }
 
+.project-pdf {
+  width: min(#{$wide}, 92vw);
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: $s-4 0 $s-3;
+}
+
+.project-pdf iframe {
+  display: block;
+  width: 100%;
+  height: min(75vh, 900px);
+  border: 1px solid $line;
+  border-radius: 4px;
+  background: $surface;
+}
+
 .back-link {
   display: inline-block;
   margin-top: $s-5;
