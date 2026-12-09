@@ -52,8 +52,11 @@ Holding both saturation temperatures fixed isolates the effects of changing refr
 
 ## Project report
 
-<div class="project-pdf">
-  <iframe src="{{ '/assets/images/project.pdf' | relative_url }}#page=1&view=FitH" title="MAE 2210 R-134a to R-1234yf project report"></iframe>
+<div class="project-report">
+  <img src="{{ '/assets/images/MAE%202210%20Portfolio_project%20draft-8.jpg' | relative_url }}" alt="Part A: Determine the R-1234yf operating pressures">
+  <img src="{{ '/assets/images/MAE%202210%20Portfolio_project%20draft-9.jpg' | relative_url }}" alt="Part B: Determine the four thermodynamic states">
+  <img src="{{ '/assets/images/MAE%202210%20Portfolio_project%20draft-10.jpg' | relative_url }}" alt="Part C: Calculate R-1234yf system performance">
+  <img src="{{ '/assets/images/MAE%202210%20Portfolio_project%20draft-11.jpg' | relative_url }}" alt="Part D: Evaluate the conversion">
 </div>
 
 ## Conclusion

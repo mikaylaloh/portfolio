@@ -384,7 +384,7 @@ main {
   margin-bottom: $s-5;
 }
 
-.project-pdf {
+.project-report {
   width: min(#{$wide}, 92vw);
   position: relative;
   left: 50%;
@@ -392,10 +392,11 @@ main {
   margin: $s-4 0 $s-3;
 }
 
-.project-pdf iframe {
+.project-report img {
   display: block;
   width: 100%;
-  height: min(75vh, 900px);
+  height: auto;
+  margin-bottom: $s-4;
   border: 1px solid $line;
   border-radius: 4px;
   background: $surface;
